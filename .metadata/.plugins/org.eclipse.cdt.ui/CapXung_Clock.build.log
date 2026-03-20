@@ -1,0 +1,10 @@
+09:16:59 **** Incremental Build of configuration Debug for project CapXung_Clock ****
+make -j12 all 
+arm-none-eabi-size  CapXung_Clock.elf 
+   text	   data	    bss	    dec	    hex	filename
+   1056	      0	   1568	   2624	    a40	CapXung_Clock.elf
+Finished building: default.size.stdout
+ 
+
+09:16:59 Build Finished. 0 errors, 0 warnings. (took 152ms)
+

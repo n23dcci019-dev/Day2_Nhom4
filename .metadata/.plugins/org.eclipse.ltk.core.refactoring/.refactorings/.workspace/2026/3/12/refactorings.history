@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;XayDungThuVien_GPIO/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc/stm32f401re_gpio.c&apos;" deleteContents="false" description="Delete resource &apos;XayDungThuVien_GPIO/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc/stm32f401re_gpio.c&apos;" element1="/XayDungThuVien_GPIO/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc/stm32f401re_gpio.c" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1773972312619"/>
+</session>
